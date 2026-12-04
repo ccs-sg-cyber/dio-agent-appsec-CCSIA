@@ -48,8 +48,9 @@ Para reproduzir este ambiente e testar o agente utilizando o **Antigravity**:
 1. Clone este repositório:
    ```bash
    git clone [https://github.com/ccs-sg-cyber/dio-agent-appsec-CCSIA.git](https://github.com/ccs-sg-cyber/dio-agent-appsec-CCSIA.git)
+   ```
 Abra a pasta raiz do projeto (dio-agent-appsec-CCSIA) diretamente no Antigravity (é essencial abrir a raiz para que o harness carregue automaticamente o AGENTS.md e a pasta skills/).
-```
+
 
 Inicie uma nova sessão com o agente no Antigravity e envie um código vulnerável para testar a skill de DevSecOps:
 
